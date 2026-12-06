@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:04:29.961Z",
+  "generatedAt": "2026-12-06T10:07:19.980Z",
   "schoolCount": 136,
   "forceFlag": false,
   "schools": {
@@ -703,8 +703,8 @@
     "totalEndpointFailed": 0,
     "sharedFailures": 0,
     "totalCfbdAttempts": 3290,
-    "durationMs": 1704758
+    "durationMs": 1696255
   },
   "totalCfbdCalls": 3290,
-  "durationMs": 1704758
+  "durationMs": 1696255
 }
